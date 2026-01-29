@@ -1,0 +1,6 @@
+pypdf
+pydantic
+sentence-transformers
+faiss-cpu
+groq
+python-dotenv
